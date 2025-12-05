@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="methods" name="Failed suite [ParallelScenarioSuite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" parallel="methods" name="Test(failed)">
+    <classes>
+      <class name="com.Jupiter.ecom.Scenarios.Scenarios">
+        <methods>
+          <include name="configBC"/>
+          <include name="scenario4"/>
+          <include name="scenario5"/>
+          <include name="configBM"/>
+          <include name="scenario2"/>
+          <include name="ConfigAC"/>
+          <include name="scenario1"/>
+        </methods>
+      </class> <!-- com.Jupiter.ecom.Scenarios.Scenarios -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [ParallelScenarioSuite] -->

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-27T09:53:00 IST" name="ScenarioSuite" finished-at="2025-10-27T09:53:39 IST" duration-ms="38643">
+    <groups>
+    </groups>
+    <test started-at="2025-10-27T09:53:00 IST" name="Test" finished-at="2025-10-27T09:53:39 IST" duration-ms="38643">
+      <class name="com.Jupiter.ecom.Scenarios.Scenarios">
+        <test-method is-config="true" signature="configBC(java.lang.String)[pri:0, instance:com.Jupiter.ecom.Scenarios.Scenarios@776aec5c]" started-at="2025-10-27T09:53:00 IST" name="configBC" finished-at="2025-10-27T09:53:05 IST" duration-ms="4436" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.Jupiter.ecom.Scenarios.Scenarios@776aec5c]" started-at="2025-10-27T09:53:05 IST" name="configBM" finished-at="2025-10-27T09:53:09 IST" duration-ms="4315" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="scenario1()[pri:0, instance:com.Jupiter.ecom.Scenarios.Scenarios@776aec5c]" started-at="2025-10-27T09:53:09 IST" name="scenario1" finished-at="2025-10-27T09:53:14 IST" duration-ms="4613" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- scenario1 -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.Jupiter.ecom.Scenarios.Scenarios@776aec5c]" started-at="2025-10-27T09:53:14 IST" name="configBM" finished-at="2025-10-27T09:53:14 IST" duration-ms="143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="scenario2()[pri:0, instance:com.Jupiter.ecom.Scenarios.Scenarios@776aec5c]" started-at="2025-10-27T09:53:14 IST" name="scenario2" finished-at="2025-10-27T09:53:15 IST" duration-ms="677" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- scenario2 -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.Jupiter.ecom.Scenarios.Scenarios@776aec5c]" started-at="2025-10-27T09:53:17 IST" name="configBM" finished-at="2025-10-27T09:53:17 IST" duration-ms="118" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="scenario3(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.Jupiter.ecom.Scenarios.Scenarios@776aec5c]" started-at="2025-10-27T09:53:17 IST" name="scenario3" data-provider="MultiData" finished-at="2025-10-27T09:53:21 IST" duration-ms="4110" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[abc]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[abc@gmail.com]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[goodcontact]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- scenario3 -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.Jupiter.ecom.Scenarios.Scenarios@776aec5c]" started-at="2025-10-27T09:53:21 IST" name="configBM" finished-at="2025-10-27T09:53:21 IST" duration-ms="120" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="scenario4()[pri:0, instance:com.Jupiter.ecom.Scenarios.Scenarios@776aec5c]" started-at="2025-10-27T09:53:21 IST" name="scenario4" finished-at="2025-10-27T09:53:38 IST" duration-ms="16629" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- scenario4 -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.Jupiter.ecom.Scenarios.Scenarios@776aec5c]" started-at="2025-10-27T09:53:38 IST" name="configBM" finished-at="2025-10-27T09:53:38 IST" duration-ms="105" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="scenario5()[pri:0, instance:com.Jupiter.ecom.Scenarios.Scenarios@776aec5c]" started-at="2025-10-27T09:53:38 IST" name="scenario5" finished-at="2025-10-27T09:53:39 IST" duration-ms="795" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- scenario5 -->
+        <test-method is-config="true" signature="ConfigAC()[pri:0, instance:com.Jupiter.ecom.Scenarios.Scenarios@776aec5c]" started-at="2025-10-27T09:53:39 IST" name="ConfigAC" finished-at="2025-10-27T09:53:39 IST" duration-ms="329" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigAC -->
+      </class> <!-- com.Jupiter.ecom.Scenarios.Scenarios -->
+    </test> <!-- Test -->
+  </suite> <!-- ScenarioSuite -->
+</testng-results>
